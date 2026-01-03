@@ -64,7 +64,7 @@ const App: React.FC = () => {
             className="bg-emerald-700 text-white px-5 py-2 rounded-full text-sm font-bold flex items-center gap-2 hover:bg-emerald-800 transition shadow-lg"
           >
             <Icons.Phone />
-            <span className="hidden sm:inline">Hemen Ara</span>
+            <span className="hidden sm:inline"> Ara</span>
           </a>
         </div>
       </nav>
@@ -144,8 +144,8 @@ const App: React.FC = () => {
                 key={cat}
                 onClick={() => setSelectedCategory(cat)}
                 className={`px-8 py-3 rounded-full text-sm font-bold transition-all duration-300 ${selectedCategory === cat
-                    ? 'bg-emerald-700 text-white shadow-xl'
-                    : 'bg-stone-100 text-stone-600 hover:bg-stone-200'
+                  ? 'bg-emerald-700 text-white shadow-xl'
+                  : 'bg-stone-100 text-stone-600 hover:bg-stone-200'
                   }`}
               >
                 {cat}
